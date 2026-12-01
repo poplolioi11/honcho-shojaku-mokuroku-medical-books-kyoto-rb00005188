@@ -1,0 +1,3842 @@
+{
+  "title": "本朝書籍目錄（醫書部，京都大學 RB00005188）",
+  "creator": "Chu, Chen-Yu",
+  "orcid": "https://orcid.org/0009-0003-9738-6914",
+  "doi": "10.5281/zenodo.24727855",
+  "version": "0.1.0",
+  "historical_author": "衣關順菴（編；Kinudome Jun’an）",
+  "historical_editor": null,
+  "publication_date": "2026-12-02",
+  "source": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00005188",
+  "iiif": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00005188/manifest.json",
+  "source_sha256": "31f5ae0998aff0e902536c50fb15bbb24cefb6754e6a15cd235fdaa251707c72",
+  "coverage": {
+    "frames": 13,
+    "frames_per_volume": {
+      "1": 13
+    },
+    "status": "AI-assisted image review",
+    "restricted_columns": []
+  },
+  "pages": [
+    {
+      "frame": 1,
+      "volume": 1,
+      "image_sha256": "f3167597097d79eba29e60bb2cfbf69f2756d7a63c8d2bdcce0288578d5efe4a",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005188/canvas/p1",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "outer-case",
+          "lines": [
+            {
+              "id": "F01",
+              "kind": "title",
+              "text": "本朝書籍目錄",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F02",
+              "kind": "subtitle",
+              "text": "醫書之部",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "藍色函套合起的題簽，兩處縛帶及右下部分貼籤；右下館籤只露邊，開函同一籤見 p0002。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 2,
+      "volume": 1,
+      "image_sha256": "687fa835eed31bed50d68a54e0cfacf8f6aaed8109ac50e1c713c02764388010",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005188/canvas/p2",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "outer-case-open",
+          "lines": [
+            {
+              "id": "F01",
+              "kind": "title",
+              "text": "本朝書籍目錄",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F02",
+              "kind": "subtitle",
+              "text": "醫書之部",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F03",
+              "kind": "spine-label",
+              "text": "本朝書籍目錄醫書之部全",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F04",
+              "kind": "shelf-label",
+              "text": "富士川本164",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "shelf-classification",
+                  "form": "ホ",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "藍色函套外背攤平；左朝上題簽重現，中央上方狹籤另有全字、下方為館籤。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 3,
+      "volume": 1,
+      "image_sha256": "69e0c4cf5fd011d98493072a784ada7f84aa12a0bef842e40e0f6a0e342ee820",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005188/canvas/p3",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "front-cover",
+          "lines": [
+            {
+              "id": "F01",
+              "kind": "title",
+              "text": "本朝書籍目錄",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F02",
+              "kind": "subtitle",
+              "text": "醫書之部",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F03",
+              "kind": "volume-label",
+              "text": "全",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F04",
+              "kind": "cover-note",
+              "text": "十四",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "F05",
+              "kind": "shelf-label",
+              "text": "富士川本164",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "shelf-classification",
+                  "form": "ホ",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "F06",
+              "kind": "unidentified-seal",
+              "text": "□",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": 0,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "封面右上淡朱印可見輪廓，實際字數未定"
+                }
+              ],
+              "ink": "red"
+            }
+          ],
+          "observations": [
+            "淺褐原裝書衣，中央右上方有十四，兼見藍館籤與兩處淡朱印。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 4,
+      "volume": 1,
+      "image_sha256": "f00b7eabe700b6c8a83a66bb82092feb526a5db306e70f417a2dfd0d914ee1b0",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005188/canvas/p4",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "inside-front-cover",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "shelf-label",
+              "text": "富士川本164",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "shelf-classification",
+                  "form": "ホ",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "右為封面內襯與館籤，紙邊破損不影響已錄字。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "title-page",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "title",
+              "text": "本朝書籍目錄",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "subtitle",
+              "text": "醫書部",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "ownership-seal",
+              "text": "富士川家藏本",
+              "marks": [],
+              "uncertainties": [],
+              "ink": "red"
+            }
+          ],
+          "observations": [
+            "左為內題。近訂口朱印，早期正文透墨不入本面。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 5,
+      "volume": 1,
+      "image_sha256": "b1b61efe324b38c608ccc5a0d3b6f7069ebef8984f7f8d586d23823f2de0a6a1",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005188/canvas/p5",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "blank-verso",
+          "lines": [],
+          "observations": [
+            "右為內題背面，反向淡黑墨與紙孔，沒有本面書寫。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "contents",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "title",
+              "text": "本朝書籍目錄醫書部",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "section-title",
+              "text": "仁和寺御室書目",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "bibliographic-entry",
+              "text": "大同類聚方",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "small-note",
+                  "form": "安陪貞直出雲廣貞",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "small-note",
+                  "form": "奉勅撰",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "bibliographic-extent",
+                  "form": "百卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "bibliographic-entry",
+              "text": "金蘭方",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "出雲廣貞男菅原峯嗣",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "奉勅撰",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "五十卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "bibliographic-entry",
+              "text": "倭名本草",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "small-note",
+                  "form": "大醫博士深江源輔仁",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "small-note",
+                  "form": "奉勅撰",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "十卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "bibliographic-entry",
+              "text": "攝要要波",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-credit",
+                  "form": "物部廣泉撰",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "二十卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "原圖暫取此連讀；與他本所見《攝養要決》相應而字形可能有歧，須保留本稿讀法"
+                }
+              ]
+            },
+            {
+              "id": "L07",
+              "kind": "bibliographic-entry",
+              "text": "掌中方",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "bibliographic-credit",
+                  "form": "源輔仁撰",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "bibliographic-entry",
+              "text": "養生抄",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "bibliographic-credit",
+                  "form": "仝",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "七卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "bibliographic-entry",
+              "text": "難經開季",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-credit",
+                  "form": "廣貞撰",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "ownership-seal",
+              "text": "京都帝國大學圖書之印",
+              "marks": [],
+              "uncertainties": [],
+              "ink": "red"
+            },
+            {
+              "id": "L11",
+              "kind": "ownership-seal",
+              "text": "富士川游寄贈",
+              "marks": [],
+              "uncertainties": [],
+              "ink": "red"
+            },
+            {
+              "id": "L12",
+              "kind": "unidentified-seal",
+              "text": "白河",
+              "marks": [],
+              "uncertainties": [],
+              "ink": "red"
+            },
+            {
+              "id": "L13",
+              "kind": "unidentified-seal",
+              "text": "未名",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "左側圓印首字形似未，印義未核"
+                }
+              ],
+              "ink": "red"
+            },
+            {
+              "id": "L14",
+              "kind": "unidentified-seal",
+              "text": "□",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": 0,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "訂口朱長方印，連綿篆草無法確定字形與字數"
+                }
+              ],
+              "ink": "red"
+            },
+            {
+              "id": "L15",
+              "kind": "accession-stamp",
+              "text": "706200昭15.9.5",
+              "marks": [],
+              "uncertainties": [],
+              "ink": "black"
+            }
+          ],
+          "observations": [
+            "左面原始目錄正文，題頭和印文相疊；圈選、撰者小字與低欄卷數分開定位。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 6,
+      "volume": 1,
+      "image_sha256": "c53bf224e688d2f7746d92d5058978bc852d9c66a7c6469ec69c96f7dbe8cdc0",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005188/canvas/p6",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "contents",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "bibliographic-entry",
+              "text": "集注太素",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-credit",
+                  "form": "小野藏根撰",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "三十卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "bibliographic-entry",
+              "text": "養生秘抄",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "bibliographic-entry",
+              "text": "醫心方",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "丹波雅忠撰",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "或康頼撰",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "三十卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "section-total",
+              "text": "以上十部卷數二百五十",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "bibliographic-entry",
+              "text": "家藏方類",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "small-note",
+                  "form": "御室書目",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "small-note",
+                  "form": "別本",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-credit",
+                  "form": "大膳大夫和氣常成撰",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "百卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "section-title",
+              "text": "通憲入道藏書目錄",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "bibliographic-entry",
+              "text": "醫心方",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "一合第百廿二櫃",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-note",
+                  "form": "九帙自一至九",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "bibliographic-entry",
+              "text": "大觀本艸目錄大觀証類本艸同帙",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "bibliographic-extent",
+                  "form": "一帖",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "kind": "bibliographic-extent",
+                  "form": "十卷上帙",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "bibliographic-extent",
+                  "form": "十卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "bibliographic-entry",
+              "text": "藥証病源歌",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "bibliographic-extent",
+                  "form": "一結四卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "bibliographic-entry",
+              "text": "合藥方",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "一帙二卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R11",
+              "kind": "section-total",
+              "text": "以上一合第廿八櫃",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "右面始接仁和寺書目，隨後另題《通憲入道藏書目錄》。同欄子題與帙次附在前條，不誤作來源館。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "contents",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "bibliographic-entry",
+              "text": "大觀本艸",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "乙帙十三卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "bibliographic-entry",
+              "text": "醫書要字",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "二卷上下",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "bibliographic-entry",
+              "text": "藥種品類",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "bibliographic-entry",
+              "text": "要藥秘方",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "bibliographic-entry",
+              "text": "本艸和名",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "下、一帖",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "bibliographic-entry",
+              "text": "應驗如神方",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "bibliographic-extent",
+                  "form": "一帙",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "section-total",
+              "text": "以上一合第卅九櫃",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "bibliographic-entry",
+              "text": "勝金方",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "上中下帙",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "section-total",
+              "text": "一合第卌櫃",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "section-total",
+              "text": "以上十一部",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "section-title",
+              "text": "增補本朝書籍記",
+              "marks": [
+                {
+                  "after": 7,
+                  "kind": "bibliographic-credit",
+                  "form": "延寳年中觀□居士刊",
+                  "position": "below",
+                  "certainty": "uncertain",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": 7,
+                  "position": "below",
+                  "reason": "原圖小字、批註或印文未定"
+                }
+              ]
+            },
+            {
+              "id": "L12",
+              "kind": "bibliographic-entry",
+              "text": "醫大同白知要諦",
+              "marks": [
+                {
+                  "after": 7,
+                  "kind": "bibliographic-credit",
+                  "form": "醫術書",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 7,
+                  "kind": "bibliographic-extent",
+                  "form": "百餘卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "左面前三叢條與櫃總數照原順序，末帶另源《增補本朝書籍記》；刊寫說明的小字待辨以□留位。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 7,
+      "volume": 1,
+      "image_sha256": "316f2c57b5f434e3f7c5b2169a07598abbba7041d58ac9f3107bfa502e878c0c",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005188/canvas/p7",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "contents",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "bibliographic-entry",
+              "text": "清法畧治",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-credit",
+                  "form": "丹波雅忠撰",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-note",
+                  "form": "此書極拙手也",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "十二卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "bibliographic-entry",
+              "text": "勘細記",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "bibliographic-credit",
+                  "form": "丹波義府記",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "十二卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "bibliographic-entry",
+              "text": "延壽明經",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-credit",
+                  "form": "和氣紀業撰",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "百卷餘",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "section-total",
+              "text": "以上四部",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "section-title",
+              "text": "和書紀年錄",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "bibliographic-credit",
+                  "form": "無名雜直平著",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "bibliographic-entry",
+              "text": "和藥方",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "bibliographic-note",
+                  "form": "養和元年",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-credit",
+                  "form": "和氣定盛作",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "bibliographic-entry",
+              "text": "病源抄",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "bibliographic-credit",
+                  "form": "丹波憲基作",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "bibliographic-entry",
+              "text": "藥種切韻抄",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "bibliographic-credit",
+                  "form": "丹波頼基作",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "bibliographic-entry",
+              "text": "灸穴抄",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "bibliographic-credit",
+                  "form": "丹波知康作",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "bibliographic-entry",
+              "text": "療治方",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "bibliographic-credit",
+                  "form": "和氣定長作",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "右有卷數及撰署，另起書源題。最右首字有明確水旁及青部，暫錄「清」。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "contents",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "section-total",
+              "text": "以上五部",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "section-title",
+              "text": "羣書一覽",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-credit",
+                  "form": "尾寄氏著",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "bibliographic-entry",
+              "text": "醫略抄",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-credit",
+                  "form": "丹波雅忠",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "bibliographic-entry",
+              "text": "万安方",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-credit",
+                  "form": "梶原性全",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "五十卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "bibliographic-entry",
+              "text": "續醫方",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-credit",
+                  "form": "仝",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "五十卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "bibliographic-note",
+              "text": "貫按官醫多紀氏所秘藏万安方六十二卷延享二年啓迪院玄岱",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "bibliographic-note",
+              "text": "謹上獻了覆載万安方第卌一奧書云",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "source-stop",
+                  "form": "墨圈",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "bibliographic-note",
+              "text": "嘉曆元年十一月十日夜丑刻清書之了往老眼不寢唯於灯燭",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「往老」一帶草寫未定"
+                }
+              ]
+            },
+            {
+              "id": "L09",
+              "kind": "bibliographic-note",
+              "text": "佐筆書寫也子孫動此志勿後為名景重所書也",
+              "marks": [
+                {
+                  "after": 19,
+                  "kind": "bibliographic-note",
+                  "form": "性全六十七",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「動」「名」疑讀"
+                }
+              ]
+            },
+            {
+              "id": "L10",
+              "kind": "bibliographic-entry",
+              "text": "棒心方",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "二卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L11",
+              "kind": "bibliographic-entry",
+              "text": "新增補遺棒心方",
+              "marks": [
+                {
+                  "after": 7,
+                  "kind": "bibliographic-credit",
+                  "form": "岡甫和甫",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 7,
+                  "kind": "bibliographic-extent",
+                  "form": "十三卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L12",
+              "kind": "bibliographic-entry",
+              "text": "延壽類要",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-credit",
+                  "form": "竹田昭慶",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "書題上選圈為墨圈；中間四道窄欄為《万安方》旁按及奧書引記，依實體順序另列。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 8,
+      "volume": 1,
+      "image_sha256": "6c3508d9de00a9428e13172e154837162e3abb25212d7b878ccd463a1b6f2aec",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005188/canvas/p8",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "contents",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "bibliographic-entry",
+              "text": "古今奇驗連珠方",
+              "marks": [
+                {
+                  "after": 7,
+                  "kind": "bibliographic-credit",
+                  "form": "治民子",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 7,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "bibliographic-entry",
+              "text": "精英本艸",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-credit",
+                  "form": "仝",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "二卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "bibliographic-entry",
+              "text": "精選秘用方",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "bibliographic-credit",
+                  "form": "三輪叙迯浪貞",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "署名中段形未定"
+                }
+              ]
+            },
+            {
+              "id": "R04",
+              "kind": "bibliographic-entry",
+              "text": "福田方",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-credit",
+                  "form": "沙門有林",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "十二卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "bibliographic-entry",
+              "text": "袖中記秘方",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "bibliographic-extent",
+                  "form": "二卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "bibliographic-entry",
+              "text": "草全日用奇妙集",
+              "marks": [
+                {
+                  "after": 7,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "bibliographic-entry",
+              "text": "慈滴軒方書",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "bibliographic-extent",
+                  "form": "六卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "bibliographic-entry",
+              "text": "啓迪集",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "bibliographic-credit",
+                  "form": "翠竹軒道三",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "八卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "bibliographic-entry",
+              "text": "切紙",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "bibliographic-credit",
+                  "form": "仝",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 2,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R10",
+              "kind": "bibliographic-entry",
+              "text": "宜禁本艸",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "二卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "個別書名與撰者、下方卷數分開著錄，兩圓圈為本頁上記。啓迪集後小裂口屬紙面，未插字。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "contents",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "bibliographic-entry",
+              "text": "天正記",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "二卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "bibliographic-entry",
+              "text": "續天正記",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "bibliographic-entry",
+              "text": "濟民記",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "三卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "bibliographic-entry",
+              "text": "醫法明鑑",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-credit",
+                  "form": "延壽院玄朔",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "四卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "bibliographic-entry",
+              "text": "延壽攝要",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "bibliographic-entry",
+              "text": "食醫要論",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-credit",
+                  "form": "僧元政",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "bibliographic-entry",
+              "text": "廣求驗經秘方",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "bibliographic-credit",
+                  "form": "向井玄升",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "bibliographic-entry",
+              "text": "喫茶養生記",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "bibliographic-credit",
+                  "form": "釋榮西",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "bibliographic-extent",
+                  "form": "二卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "bibliographic-entry",
+              "text": "安驥集",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "bibliographic-credit",
+                  "form": "療馬書",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "六十卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "bibliographic-entry",
+              "text": "囘鏡",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "bibliographic-credit",
+                  "form": "仝",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 2,
+                  "kind": "bibliographic-extent",
+                  "form": "二十卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "濟民記下有補痕但不缺明確正文；撰者有留空即留空。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 9,
+      "volume": 1,
+      "image_sha256": "ecd9833b2fdc8e0e78fb398a0829fb6f9161b2c4ae2b3fd7f7622a3560bc78ff",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005188/canvas/p9",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "contents",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "bibliographic-entry",
+              "text": "梧桐",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "bibliographic-credit",
+                  "form": "療馬書",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 2,
+                  "kind": "bibliographic-extent",
+                  "form": "十二卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "section-total",
+              "text": "以上廿七部",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "bibliographic-note",
+                  "form": "寫本尾寄氏所讀視而語每一卷之",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "bibliographic-note",
+              "text": "無出於以上書目中本朝醫書數十部",
+              "marks": [],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "bibliographic-entry",
+              "text": "藥經太素",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-credit",
+                  "form": "和氣廣世撰",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "bibliographic-entry",
+              "text": "靈蘭集",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "bibliographic-credit",
+                  "form": "細川勝元撰",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "百卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R06",
+              "kind": "bibliographic-entry",
+              "text": "靈蘭集治療記",
+              "marks": [
+                {
+                  "after": 6,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R07",
+              "kind": "bibliographic-entry",
+              "text": "治瘡記",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "bibliographic-credit",
+                  "form": "仁明帝勅大村直福吉撰",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R08",
+              "kind": "bibliographic-entry",
+              "text": "本朝醫考",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-credit",
+                  "form": "菅原峯嗣著",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R09",
+              "kind": "bibliographic-entry",
+              "text": "醫綱本記",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "bibliographic-credit",
+                  "form": "舊事記所載職兮叨者",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "三卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "下端小註疑"
+                }
+              ]
+            },
+            {
+              "id": "R10",
+              "kind": "bibliographic-entry",
+              "text": "延年要抄",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "右首『梧桐』仍屬上一段，『以上廿七部』後又列未出前目的條目。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "contents",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "bibliographic-entry",
+              "text": "康頼本艸",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "small-note",
+                  "form": "一名和名傳抄",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "small-note",
+                  "form": "或名勅御記",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-credit",
+                  "form": "丹波康頼作",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "二卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "bibliographic-entry",
+              "text": "醫略抄",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-note",
+                  "form": "杉尾神庫秘本",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-credit",
+                  "form": "丹波雅忠撰",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "bibliographic-entry",
+              "text": "醫心方拾遺",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "bibliographic-note",
+                  "form": "僅傳序文一被其語也皆金條玉條",
+                  "position": "inline",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "bibliographic-credit",
+                  "form": "雅忠作",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "bibliographic-extent",
+                  "form": "廿卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "bibliographic-entry",
+              "text": "神遺衆古秘方錄",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 7,
+                  "kind": "bibliographic-credit",
+                  "form": "丹波康頼作",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 7,
+                  "kind": "bibliographic-extent",
+                  "form": "三卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "bibliographic-entry",
+              "text": "衛生秘要欽",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "small-note",
+                  "form": "正應元年八月七日皇后宮權大夫公衡御",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "small-note",
+                  "form": "抄寫進之奇世之珍書也",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "bibliographic-credit",
+                  "form": "大膳權大夫丹波盛長加一見了",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "bibliographic-extent",
+                  "form": "卷物",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "bibliographic-entry",
+              "text": "鹽土傳",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "二卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "bibliographic-entry",
+              "text": "玉籠神傳百二十八方",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 1,
+                  "kind": "kana",
+                  "form": "タマ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 2,
+                  "kind": "kana",
+                  "form": "コメ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 9,
+                  "kind": "small-note",
+                  "form": "出雲大社奉行所秘傳之神方",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 9,
+                  "kind": "small-note",
+                  "form": "和方書之鼻祖而丁重裏秘藏一奇書",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "bibliographic-entry",
+              "text": "女彦名三十六方",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 7,
+                  "kind": "bibliographic-credit",
+                  "form": "神祇伯白川家所傳云",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 7,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "bibliographic-entry",
+              "text": "女彦名藥母抄",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "全頁九個列首墨圈；左下兩窄列及『衛生秘要』下長注分別保留與原條目的位置關係。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 10,
+      "volume": 1,
+      "image_sha256": "644e658be8bf1278fd77411e9d67877255799b0944c6ad080f53a52d2f112263",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005188/canvas/p10",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "contents",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "bibliographic-entry",
+              "text": "百藥神方",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "bibliographic-entry",
+              "text": "龜靈傳",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "君乃八百比丘尼所遺傳之和方書哥",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "small-note",
+                  "form": "上毛縣事室法眼所傳嬪々神方也",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "bibliographic-extent",
+                  "form": "三卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "小註末段數字形待核"
+                }
+              ]
+            },
+            {
+              "id": "R03",
+              "kind": "bibliographic-entry",
+              "text": "古傳長息夏術",
+              "marks": [
+                {
+                  "after": 0,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "small-note",
+                  "form": "今世人躋壽域養性法厚",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "small-note",
+                  "form": "神授古傳方也",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "bibliographic-extent",
+                  "form": "一卷",
+                  "position": "below",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "只有右側三條為本面。下一側近外緣可見《古傳長息夏術》，其下小字是題解而非做法。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "text",
+          "lines": [
+            {
+              "id": "L01",
+              "kind": "body",
+              "text": "厚傳本朝醫書數十部數百卷惜哉亡逸已久",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "kana",
+                  "form": "ス",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 1,
+                  "kind": "reading-order",
+                  "form": "レ",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 2,
+                  "kind": "kana",
+                  "form": "ルヲ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 2,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 17,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 18,
+                  "kind": "kana",
+                  "form": "シ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L02",
+              "kind": "body",
+              "text": "矣僕多年苦辛利意得印數十部而所秘藏重",
+              "marks": [
+                {
+                  "after": 9,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 9,
+                  "kind": "source-circle",
+                  "form": "墨圈",
+                  "position": "above",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 15,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L03",
+              "kind": "body",
+              "text": "襲以其方法施諸事每試驗響應不借用漢土",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "kana",
+                  "form": "ヲ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 7,
+                  "kind": "kana",
+                  "form": "ニ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 9,
+                  "kind": "kana",
+                  "form": "ニ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 9,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "reading-order",
+                  "form": "レ",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L04",
+              "kind": "body",
+              "text": "手蘭方手而治療之方法有殊於本朝豈何及求",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "kana",
+                  "form": "シ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 2,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 11,
+                  "kind": "reading-order",
+                  "form": "レ",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "kind": "kana",
+                  "form": "リ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 13,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 15,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 17,
+                  "kind": "kana",
+                  "form": "ソ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 19,
+                  "kind": "kana",
+                  "form": "ルニ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 19,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L05",
+              "kind": "body",
+              "text": "異邦之方法邪舉世之鳴醫者多信漢土者深於",
+              "marks": [
+                {
+                  "after": 5,
+                  "kind": "kana",
+                  "form": "ニ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "kana",
+                  "form": "ヤ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "kind": "reading-order",
+                  "form": "レ",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 13,
+                  "kind": "kana",
+                  "form": "ク",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 16,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 18,
+                  "kind": "kana",
+                  "form": "ク",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 19,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L06",
+              "kind": "body",
+              "text": "漢而淺於本朝用蘭方者淺於漢土而深於蘭荷",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "kana",
+                  "form": "ク",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 7,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 9,
+                  "kind": "kana",
+                  "form": "ヲ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 9,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 11,
+                  "kind": "kana",
+                  "form": "ク",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 17,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 19,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L07",
+              "kind": "body",
+              "text": "各為一家漢土有謗蘭方蘭方家誹漢土可謂因",
+              "marks": [
+                {
+                  "after": 2,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 7,
+                  "kind": "kana",
+                  "form": "ハ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "kind": "kana",
+                  "form": "リ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "kind": "kana",
+                  "form": "ヲ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "kana",
+                  "form": "ル",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 16,
+                  "kind": "kana",
+                  "form": "ヲ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 16,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 17,
+                  "kind": "reading-order",
+                  "form": "レ",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L08",
+              "kind": "body",
+              "text": "偏之見也僕初學漢而未熟亦信蘭方遂至山寺研",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "kana",
+                  "form": "ナリ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "kana",
+                  "form": "メ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 7,
+                  "kind": "reading-order",
+                  "form": "レ",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "kind": "kana",
+                  "form": "ヲ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "kind": "kana",
+                  "form": "タ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "kind": "reading-order",
+                  "form": "レ",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 11,
+                  "kind": "kana",
+                  "form": "サ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 13,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 15,
+                  "kind": "kana",
+                  "form": "ヲ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 15,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 16,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 19,
+                  "kind": "kana",
+                  "form": "ニ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 19,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L09",
+              "kind": "body",
+              "text": "究治術雖有所大感慨於道在通求諸遐棄在易求",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "kana",
+                  "form": "ヲ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 3,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "reading-order",
+                  "form": "レ",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "reading-order",
+                  "form": "レ",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "small-note",
+                  "form": "下",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "kind": "small-note",
+                  "form": "中",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 9,
+                  "kind": "kana",
+                  "form": "スル",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 11,
+                  "kind": "kana",
+                  "form": "ハ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "kind": "reading-order",
+                  "form": "レ",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 13,
+                  "kind": "kana",
+                  "form": "キ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "kana",
+                  "form": "メ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 15,
+                  "kind": "kana",
+                  "form": "コレヲ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 16,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 17,
+                  "kind": "kana",
+                  "form": "ハ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 18,
+                  "kind": "kana",
+                  "form": "テ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 18,
+                  "kind": "reading-order",
+                  "form": "レ",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 19,
+                  "kind": "kana",
+                  "form": "キニ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 20,
+                  "kind": "kana",
+                  "form": "ル",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 20,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "L10",
+              "kind": "body",
+              "text": "諸難之謗醫家者流多似未知有本朝神代自賜",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "kana",
+                  "form": "コレヲ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "small-note",
+                  "form": "上",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "small-note",
+                  "form": "世",
+                  "position": "upper",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 10,
+                  "kind": "reading-order",
+                  "form": "レ",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 11,
+                  "kind": "reading-order",
+                  "form": "レ",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "kind": "reading-order",
+                  "form": "レ",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 13,
+                  "kind": "kana",
+                  "form": "ルヲ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 13,
+                  "kind": "small-note",
+                  "form": "下",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 18,
+                  "kind": "kana",
+                  "form": "ラ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 18,
+                  "kind": "reading-order",
+                  "form": "レ",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 19,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "末跋開始。逐欄分漢文大字、右側送假名、左側一二點與レ點，以及原文有意指稱的墨圈。欄中密訓點已標可辨位置，微細點形仍有待核。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 11,
+      "volume": 1,
+      "image_sha256": "3816d616386fbe7fff498b19c57739ef998b356149696c330369152f276819dd",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005188/canvas/p11",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "text",
+          "lines": [
+            {
+              "id": "R01",
+              "kind": "body",
+              "text": "名號意富加牟豆美命以來先於漢土蘭方之",
+              "marks": [
+                {
+                  "after": 9,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 12,
+                  "kind": "kana",
+                  "form": "ツ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 13,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R02",
+              "kind": "body",
+              "text": "本朝自然醫藥両太神遺傳之方法也於是僕誠暗才",
+              "marks": [
+                {
+                  "after": 4,
+                  "kind": "kana",
+                  "form": "ノ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 14,
+                  "kind": "small-note",
+                  "form": "止",
+                  "position": "left",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 16,
+                  "kind": "reading-order",
+                  "form": "レ",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 17,
+                  "kind": "kana",
+                  "form": "テ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 20,
+                  "kind": "kana",
+                  "form": "ク",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R03",
+              "kind": "body",
+              "text": "拙與相爲謀之徒憤恨本朝醫道復古之忠志遂沒",
+              "marks": [
+                {
+                  "after": 1,
+                  "kind": "kana",
+                  "form": "レテ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 2,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 7,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 8,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 9,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 18,
+                  "kind": "kana",
+                  "form": "ヲ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 19,
+                  "kind": "reading-order",
+                  "form": "一",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 20,
+                  "kind": "reading-order",
+                  "form": "二",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R04",
+              "kind": "body",
+              "text": "願師何其忘之",
+              "marks": [
+                {
+                  "after": 3,
+                  "kind": "kana",
+                  "form": "ソ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 4,
+                  "kind": "reading-order",
+                  "form": "レ",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 5,
+                  "kind": "reading-order",
+                  "form": "レ",
+                  "position": "lower",
+                  "certainty": "seen",
+                  "ink": "black"
+                },
+                {
+                  "after": 6,
+                  "kind": "kana",
+                  "form": "ヲ",
+                  "position": "right",
+                  "certainty": "seen",
+                  "ink": "black"
+                }
+              ],
+              "uncertainties": []
+            },
+            {
+              "id": "R05",
+              "kind": "credit",
+              "text": "衣關順菴謹識",
+              "marks": [],
+              "uncertainties": []
+            }
+          ],
+          "observations": [
+            "守原書語序及側點。右卷末五欄，片假名與正文區隔；落署『衣關順菴謹識』，未見紀年。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "blank",
+          "lines": [],
+          "observations": [
+            "左襯白紙有破孔與少量墨漬，沒有本面文字。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 12,
+      "volume": 1,
+      "image_sha256": "2fbe704ecbc9e7d6b5ed88c8dbb116285d72bed799bdfb1228b8134521988c0d",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005188/canvas/p12",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "R",
+          "role": "blank-verso",
+          "lines": [],
+          "observations": [
+            "右側襯頁有背透字樣及紙斑，無本面字。"
+          ]
+        },
+        {
+          "side": "L",
+          "role": "inside-back-cover",
+          "lines": [],
+          "observations": [
+            "封底裏局部殘破見紙層，無本面字。"
+          ]
+        }
+      ],
+      "limitations": []
+    },
+    {
+      "frame": 13,
+      "volume": 1,
+      "image_sha256": "47b032976280075a7d85eec3558d3e9cb00204718268d855ee61a0ddd4dc1eb2",
+      "canvas_id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00005188/canvas/p13",
+      "status": "image-reviewed",
+      "method": "direct-image-review",
+      "sides": [
+        {
+          "side": "F",
+          "role": "back-cover",
+          "lines": [
+            {
+              "id": "F01",
+              "kind": "unidentified-seal",
+              "text": "□",
+              "marks": [],
+              "uncertainties": [
+                {
+                  "after": 0,
+                  "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "封底左下模糊兩朱印疊鄰，不知字數"
+                }
+              ],
+              "ink": "red"
+            }
+          ],
+          "observations": [
+            "褐色封底有線縫、磨破及暗淡朱印兩方。"
+          ]
+        }
+      ],
+      "limitations": []
+    }
+  ]
+}

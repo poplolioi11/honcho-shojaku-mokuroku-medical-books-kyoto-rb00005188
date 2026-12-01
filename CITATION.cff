@@ -1,0 +1,44 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Cite the archived release and identify the source canvas and column.",
+  "type": "dataset",
+  "title": "本朝書籍目錄（醫書部，衣關順菴編本）轉錄 / Honchō shojaku mokuroku (Medical Books, compiled by Kinudome Jun'an): Transcription",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "version": "0.1.0",
+  "date-released": "2026-12-02",
+  "repository-code": "https://github.com/poplolioi11/honcho-shojaku-mokuroku-medical-books-kyoto-rb00005188",
+  "url": "https://github.com/poplolioi11/honcho-shojaku-mokuroku-medical-books-kyoto-rb00005188",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "History of Japanese Medicine",
+    "醫籍書目",
+    "Medical Bibliography",
+    "藏書目錄",
+    "Library Catalogs",
+    "漢文",
+    "Classical Chinese",
+    "漢文訓讀",
+    "Kanbun Kundoku",
+    "返點",
+    "Kaeriten",
+    "古籍抄本",
+    "Manuscripts",
+    "江戶時代",
+    "Edo Period",
+    "本朝書籍目錄",
+    "本朝書籍目録(医書部)",
+    "Honchō shojaku mokuroku",
+    "衣關順菴",
+    "Kinudome Jun'an"
+  ],
+  "doi": "10.5281/zenodo.24727855"
+}
